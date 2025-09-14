@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>巴菲特價值投資學院 - 投資智慧教育平台</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav__brand">
+                <h2>巴菲特價值投資學院</h2>
+            </div>
+            <ul class="nav__menu">
+                <li><a href="#home" class="nav__link active">首頁</a></li>
+                <li><a href="#core" class="nav__link">價值投資核心</a></li>
+                <li><a href="#risk" class="nav__link">風險管理</a></li>
+                <li><a href="#psychology" class="nav__link">投資心理學</a></li>
+                <li><a href="#compound" class="nav__link">複利效應</a></li>
+                <li><a href="#analysis" class="nav__link">市場分析</a></li>
+            </ul>
+            <button class="nav__toggle">☰</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section hero">
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero__text">
+                        <h1>學習巴菲特的投資智慧</h1>
+                        <p class="hero__subtitle">掌握價值投資的核心原則，建立長期財富增長策略</p>
+                        <div class="hero__quote">
+                            <blockquote id="rotating-quote">
+                                "我們的投資策略是：當別人恐懼時我們貪婪，當別人貪婪時我們恐懼。"
+                            </blockquote>
+                            <cite>— 華倫·巴菲特</cite>
+                        </div>
+                        <div class="hero__stats">
+                            <div class="stat">
+                                <div class="stat__number">20.1%</div>
+                                <div class="stat__label">年化報酬率 (1965-2024)</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat__number">$334.2B</div>
+                                <div class="stat__label">當前現金部位</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat__number">4,384,748%</div>
+                                <div class="stat__label">帳面價值成長</div>
+                            </div>
+                        </div>
+                        <div class="hero__actions">
+                            <button class="btn btn--primary" onclick="scrollToSection('core')">開始學習</button>
+                            <button class="btn btn--outline" onclick="scrollToSection('compound')">複利計算器</button>
+                        </div>
+                    </div>
+                    <div class="hero__image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1754688044/pplx_project_search_images/68bd090003b0f629f912574f0cc707d3f414079e.png" alt="華倫·巴菲特" class="hero__img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Investing Core Section -->
+        <section id="core" class="section core">
+            <div class="container">
+                <h2 class="section__title">價值投資核心原則</h2>
+                <p class="section__subtitle">巴菲特投資哲學的四大支柱</p>
+                
+                <div class="principles">
+                    <div class="principle-card" data-principle="safety_margin">
+                        <div class="principle-card__icon">🛡️</div>
+                        <h3>安全邊際</h3>
+                        <p>以低於內在價值的價格買入股票</p>
+                    </div>
+                    <div class="principle-card" data-principle="mr_market">
+                        <div class="principle-card__icon">📈</div>
+                        <h3>市場先生</h3>
+                        <p>利用市場的情緒化波動</p>
+                    </div>
+                    <div class="principle-card" data-principle="economic_moat">
+                        <div class="principle-card__icon">🏰</div>
+                        <h3>護城河</h3>
+                        <p>尋找具有持續競爭優勢的公司</p>
+                    </div>
+                    <div class="principle-card" data-principle="circle_competence">
+                        <div class="principle-card__icon">🎯</div>
+                        <h3>能力圈</h3>
+                        <p>只投資自己了解的行業</p>
+                    </div>
+                </div>
+
+                <div class="principle-detail" id="principle-detail">
+                    <div class="principle-detail__content">
+                        <h3 id="detail-title">選擇一個原則了解更多</h3>
+                        <p id="detail-description">點擊上方的任何一個原則卡片，深入了解巴菲特的投資智慧。</p>
+                        <ul id="detail-points"></ul>
+                    </div>
+                </div>
+
+                <div class="brands-showcase">
+                    <h3>巴菲特投資的知名品牌</h3>
+                    <div class="brands-grid">
+                        <div class="brand-card">
+                            <div class="brand-name">Apple</div>
+                            <div class="brand-category">科技</div>
+                        </div>
+                        <div class="brand-card">
+                            <div class="brand-name">Coca-Cola</div>
+                            <div class="brand-category">消費</div>
+                        </div>
+                        <div class="brand-card">
+                            <div class="brand-name">Nike</div>
+                            <div class="brand-category">服飾</div>
+                        </div>
+                        <div class="brand-card">
+                            <div class="brand-name">Microsoft</div>
+                            <div class="brand-category">軟體</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Risk Management Section -->
+        <section id="risk" class="section risk">
+            <div class="container">
+                <h2 class="section__title">風險管理策略</h2>
+                <p class="section__subtitle">分散投資與現金配置的智慧</p>
+
+                <div class="risk-content">
+                    <div class="risk-pyramid">
+                        <h3>投資組合分散策略</h3>
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1754692029/pplx_project_search_images/8a02949b980821b307a8ce1e6629af2ed7759ec4.png" alt="風險管理金字塔" class="pyramid-img">
+                        <div class="diversification-types">
+                            <div class="div-type">📊 股票組合</div>
+                            <div class="div-type">🏭 產業分散</div>
+                            <div class="div-type">🌍 地域分散</div>
+                            <div class="div-type">⏰ 時間分散</div>
+                        </div>
+                    </div>
+
+                    <div class="cash-allocation">
+                        <h3>現金配置策略表</h3>
+                        <p>根據S&P 500本益比調整現金比例</p>
+                        <table class="allocation-table">
+                            <thead>
+                                <tr>
+                                    <th>S&P 500 本益比</th>
+                                    <th>現金比例</th>
+                                    <th>投資比例</th>
+                                    <th>市場狀況</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>10</td>
+                                    <td class="cash-low">25%</td>
+                                    <td class="invest-high">75%</td>
+                                    <td class="status status--success">絕佳機會</td>
+                                </tr>
+                                <tr>
+                                    <td>20</td>
+                                    <td class="cash-med">50%</td>
+                                    <td class="invest-med">50%</td>
+                                    <td class="status status--info">合理價位</td>
+                                </tr>
+                                <tr>
+                                    <td>30</td>
+                                    <td class="cash-high">75%</td>
+                                    <td class="invest-low">25%</td>
+                                    <td class="status status--warning">價格偏高</td>
+                                </tr>
+                                <tr>
+                                    <td>40</td>
+                                    <td class="cash-full">100%</td>
+                                    <td class="invest-none">0%</td>
+                                    <td class="status status--error">泡沫警戒</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="risk-checklist">
+                    <h3>風險管理檢查清單</h3>
+                    <div class="checklist">
+                        <label class="checklist-item">
+                            <input type="checkbox"> 了解投資標的的業務模式
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox"> 評估公司的競爭優勢
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox"> 分析財務報表健康度
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox"> 計算安全邊際
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox"> 控制單一投資比例
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox"> 保持足夠現金部位
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investment Psychology Section -->
+        <section id="psychology" class="section psychology">
+            <div class="container">
+                <h2 class="section__title">投資心理學</h2>
+                <p class="section__subtitle">克服情緒，培養正確投資心態</p>
+
+                <div class="psychology-content">
+                    <div class="emotion-meter">
+                        <h3>市場情緒計量器</h3>
+                        <div class="meter">
+                            <div class="meter__scale">
+                                <div class="meter__section fear">恐懼</div>
+                                <div class="meter__section neutral">中性</div>
+                                <div class="meter__section greed">貪婪</div>
+                            </div>
+                            <div class="meter__needle" id="emotion-needle"></div>
+                        </div>
+                        <div class="meter__controls">
+                            <button class="btn btn--sm" onclick="setEmotion('fear')">恐懼時期</button>
+                            <button class="btn btn--sm" onclick="setEmotion('neutral')">正常時期</button>
+                            <button class="btn btn--sm" onclick="setEmotion('greed')">貪婪時期</button>
+                        </div>
+                        <p class="meter__advice" id="emotion-advice">選擇市場情緒來獲得投資建議</p>
+                    </div>
+
+                    <div class="biases-section">
+                        <h3>常見認知偏誤</h3>
+                        <div class="biases-grid">
+                            <div class="bias-card">
+                                <h4>確認偏誤</h4>
+                                <p>只接受支持自己觀點的資訊</p>
+                                <div class="bias-solution">💡 主動尋找反對意見</div>
+                            </div>
+                            <div class="bias-card">
+                                <h4>損失厭惡</h4>
+                                <p>對損失的恐懼超過獲利的期待</p>
+                                <div class="bias-solution">💡 專注長期價值創造</div>
+                            </div>
+                            <div class="bias-card">
+                                <h4>從眾效應</h4>
+                                <p>跟隨大眾做出投資決定</p>
+                                <div class="bias-solution">💡 獨立思考與研究</div>
+                            </div>
+                            <div class="bias-card">
+                                <h4>過度自信</h4>
+                                <p>高估自己的投資能力</p>
+                                <div class="bias-solution">💡 保持謙遜與學習</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mindset-tips">
+                        <h3>正確投資心態</h3>
+                        <div class="tips-list">
+                            <div class="tip">
+                                <div class="tip__icon">🧘</div>
+                                <div class="tip__content">
+                                    <h4>保持冷靜</h4>
+                                    <p>不被市場短期波動影響情緒</p>
+                                </div>
+                            </div>
+                            <div class="tip">
+                                <div class="tip__icon">📚</div>
+                                <div class="tip__content">
+                                    <h4>持續學習</h4>
+                                    <p>不斷提升投資知識與技能</p>
+                                </div>
+                            </div>
+                            <div class="tip">
+                                <div class="tip__icon">⏳</div>
+                                <div class="tip__content">
+                                    <h4>長期思維</h4>
+                                    <p>專注企業長期價值而非短期股價</p>
+                                </div>
+                            </div>
+                            <div class="tip">
+                                <div class="tip__icon">🤝</div>
+                                <div class="tip__content">
+                                    <h4>耐心等待</h4>
+                                    <p>等待合適的投資機會出現</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compound Interest Section -->
+        <section id="compound" class="section compound">
+            <div class="container">
+                <h2 class="section__title">複利效應</h2>
+                <p class="section__subtitle">時間是投資最好的朋友</p>
+
+                <div class="compound-content">
+                    <div class="calculator-section">
+                        <h3>複利計算器</h3>
+                        <div class="calculator">
+                            <div class="calculator__inputs">
+                                <div class="form-group">
+                                    <label class="form-label">初始投資金額 (NT$)</label>
+                                    <input type="number" id="initial-amount" class="form-control" value="100000" min="1000">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">年報酬率 (%)</label>
+                                    <input type="number" id="annual-rate" class="form-control" value="7" min="1" max="30" step="0.1">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">投資年數</label>
+                                    <input type="number" id="investment-years" class="form-control" value="30" min="1" max="50">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">每月定期投資 (NT$)</label>
+                                    <input type="number" id="monthly-investment" class="form-control" value="0" min="0">
+                                </div>
+                            </div>
+                            <button class="btn btn--primary" onclick="calculateCompound()">計算</button>
+                            <div class="calculator__result" id="compound-result">
+                                <div class="result-item">
+                                    <span class="result-label">最終金額：</span>
+                                    <span class="result-value" id="final-amount">NT$ 761,226</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-label">總投資：</span>
+                                    <span class="result-value" id="total-invested">NT$ 100,000</span>
+                                </div>
+                                <div class="result-item">
+                                    <span class="result-label">獲利：</span>
+                                    <span class="result-value profit" id="total-profit">NT$ 661,226</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-section">
+                        <h3>複利成長視覺化</h3>
+                        <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/595bcd2731f04856e3e63347af0471c5/ae88b243-8967-436a-9640-57ae250505b5/2c5673b4.png" alt="複利效應比較圖表" class="compound-chart">
+                    </div>
+                </div>
+
+                <div class="scenarios-comparison">
+                    <h3>不同報酬率情境比較</h3>
+                    <div class="scenarios-grid">
+                        <div class="scenario-card conservative">
+                            <h4>保守型 (5%)</h4>
+                            <div class="scenario-timeline">
+                                <div class="timeline-item">
+                                    <span class="year">10年</span>
+                                    <span class="amount">$155,000</span>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="year">20年</span>
+                                    <span class="amount">$265,000</span>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="year">30年</span>
+                                    <span class="amount">$432,000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="scenario-card moderate">
+                            <h4>穩健型 (7%)</h4>
+                            <div class="scenario-timeline">
+                                <div class="timeline-item">
+                                    <span class="year">10年</span>
+                                    <span class="amount">$197,000</span>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="year">20年</span>
+                                    <span class="amount">$387,000</span>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="year">30年</span>
+                                    <span class="amount">$749,000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="scenario-card aggressive">
+                            <h4>積極型 (10%)</h4>
+                            <div class="scenario-timeline">
+                                <div class="timeline-item">
+                                    <span class="year">10年</span>
+                                    <span class="amount">$274,000</span>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="year">20年</span>
+                                    <span class="amount">$673,000</span>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="year">30年</span>
+                                    <span class="amount">$1,645,000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Analysis Section -->
+        <section id="analysis" class="section analysis">
+            <div class="container">
+                <h2 class="section__title">市場分析</h2>
+                <p class="section__subtitle">掌握市場脈動，做出明智決策</p>
+
+                <div class="analysis-content">
+                    <div class="pe-analysis">
+                        <h3>S&P 500 本益比分析</h3>
+                        <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/595bcd2731f04856e3e63347af0471c5/392d8a08-4781-482a-a2bc-dd174d2d8164/2c5673b4.png" alt="S&P 500本益比歷史趨勢" class="pe-chart">
+                        
+                        <div class="pe-table">
+                            <h4>近年市場估值狀況</h4>
+                            <table class="market-table">
+                                <thead>
+                                    <tr>
+                                        <th>年份</th>
+                                        <th>本益比</th>
+                                        <th>市場狀況</th>
+                                        <th>投資建議</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>2020</td>
+                                        <td>39.90</td>
+                                        <td class="status status--error">高估</td>
+                                        <td>謹慎觀望</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2021</td>
+                                        <td>24.09</td>
+                                        <td class="status status--info">合理</td>
+                                        <td>選擇性投資</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2022</td>
+                                        <td>22.23</td>
+                                        <td class="status status--info">合理</td>
+                                        <td>逐步建倉</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2023</td>
+                                        <td>24.79</td>
+                                        <td class="status status--info">合理</td>
+                                        <td>持續投資</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2024</td>
+                                        <td>27.99</td>
+                                        <td class="status status--warning">略高估</td>
+                                        <td>提高標準</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="trading-costs">
+                        <h3>當沖交易成本分析</h3>
+                        <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/595bcd2731f04856e3e63347af0471c5/071de3c2-aa12-4f4d-a30c-9b2744dea9f9/2c5673b4.png" alt="當沖年度成本分析" class="trading-chart">
+                        
+                        <div class="cost-breakdown">
+                            <h4>交易成本明細</h4>
+                            <div class="cost-items">
+                                <div class="cost-item">
+                                    <span class="cost-label">手續費</span>
+                                    <span class="cost-value">0.1425%</span>
+                                </div>
+                                <div class="cost-item">
+                                    <span class="cost-label">證交稅</span>
+                                    <span class="cost-value">0.15%</span>
+                                </div>
+                                <div class="cost-item total">
+                                    <span class="cost-label">單次總成本</span>
+                                    <span class="cost-value">0.435%</span>
+                                </div>
+                            </div>
+                            <p class="cost-warning">⚠️ 頻繁交易的隱藏代價：以100萬資金每日當沖，年成本高達104.4萬！</p>
+                        </div>
+                    </div>
+
+                    <div class="resources-section">
+                        <h3>可靠的金融資料來源</h3>
+                        <div class="resources-grid">
+                            <a href="https://www.sec.gov/edgar" target="_blank" class="resource-card">
+                                <h4>SEC EDGAR</h4>
+                                <p>美國上市公司財報資料庫</p>
+                            </a>
+                            <a href="https://www.morningstar.com" target="_blank" class="resource-card">
+                                <h4>Morningstar</h4>
+                                <p>專業投資研究分析</p>
+                            </a>
+                            <a href="https://finance.yahoo.com" target="_blank" class="resource-card">
+                                <h4>Yahoo Finance</h4>
+                                <p>即時股價與財務數據</p>
+                            </a>
+                            <a href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" class="resource-card">
+                                <h4>巴菲特股東信</h4>
+                                <p>波克夏年度股東信件</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h4>巴菲特價值投資學院</h4>
+                    <p>學習世界投資大師的智慧，建立長期財富增長策略</p>
+                </div>
+                <div class="footer__section">
+                    <h4>免責聲明</h4>
+                    <p>本網站內容僅供教育用途，不構成投資建議。投資有風險，請謹慎評估。</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 巴菲特價值投資學院. 教育內容僅供參考。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

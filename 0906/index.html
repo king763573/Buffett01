@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>從生活學投資，跟著巴菲特學價值投資</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="navbar-brand">
+                    <h1>耐力財富學院</h1>
+                </div>
+                <div class="navbar-menu">
+                    <a href="#home" class="nav-link">首頁</a>
+                    <a href="#philosophy" class="nav-link">巴菲特哲學</a>
+                    <a href="#principles" class="nav-link">核心原則</a>
+                    <a href="#taiwan-stocks" class="nav-link">台股基礎</a>
+                    <a href="#tools" class="nav-link">投資工具</a>
+                    <a href="#portfolio" class="nav-link">投資組合</a>
+                    <a href="#valuation" class="nav-link">估價工具</a>
+                    <a href="#quiz" class="nav-link">學習測驗</a>
+                    <a href="#sharing" class="nav-link">心得分享</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWY0NmU0NmQ0YjdiY2U4YjU3YzJkZWI1YjMyZDY5YjBlYzQ1MDNiZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/IgpAALiVNo716/giphy.gif" alt="Warren Buffett GIF" style="width: 200px; border-radius: 50%; margin-bottom: 20px;">
+                <h1>從生活學投資，跟著巴菲特學價值投資</h1>
+                <p class="hero-subtitle">透過股神巴菲特的投資智慧，學習長期價值投資策略</p>
+                <div class="instructor-info">
+                    <h3>講師：耐力財富教練 - Iverson</h3>
+                    <p>
+                        <strong>經歷:</strong><br>
+                        - 巴菲特線上學院客座講師<br>
+                        - 線上課程講師, 私人數學家教<br>
+                        <strong>專長:</strong><br>
+                        - 股票價值投資、美股選擇權及高效存錢法<br>
+                        - 工作三年存到第一桶金<br>
+                        - 五年買到屬於自己的千萬豪宅<br>
+                        - 美股股息收入高達6位數
+                    </p>
+                </div>
+                <button class="btn btn--primary btn--lg" onclick="scrollToSection('philosophy')">
+                    開始學習之旅
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="philosophy" class="section">
+        <div class="container">
+            <h2 class="section-title">巴菲特投資哲學</h2>
+            <div class="quotes-grid">
+                <div class="quote-card" data-index="0">
+                    <div class="quote-content">
+                        <blockquote>"別人恐懼時貪婪，別人貪婪時恐懼"</blockquote>
+                        <p class="quote-explanation">在市場恐慌時找到機會，在市場狂熱時保持理性</p>
+                    </div>
+                </div>
+                <div class="quotes-carousel">
+                    <button class="carousel-btn carousel-prev" onclick="changeQuote(-1)">‹</button>
+                    <button class="carousel-btn carousel-next" onclick="changeQuote(1)">›</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="principles" class="section">
+        <div class="container">
+            <h2 class="section-title">三大核心原則</h2>
+            <div class="philosophy-concepts">
+                <div class="concept-card">
+                     <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDY3YzRjNzJkMjZkZTM4YjMzMGEyM2Y5YzA5YjU5YmU3MjdiMmVmOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUPGcemrjs29jYp2aQ/giphy.gif" alt="Value Investing GIF" style="max-width: 100px; margin-bottom: 16px;">
+                    <h4>價值投資：尋找內在價值</h4>
+                    <p>價值投資是巴菲特策略的基石。這不僅是尋找便宜的股票，而是以合理的價格購買優秀的企業。他會深入分析公司的財務狀況、盈利能力和現金流，以確定其真正的內在價值。</p>
+                </div>
+                <div class="concept-card">
+                    <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDY5MjE3OTEzMzBjZWE0YjY0ZDI0OTU1MmU2N2MxZWY2MjE2ZDAzMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/d2bOZ4zvrpTGM/giphy.gif" alt="Long-term GIF" style="max-width: 100px; margin-bottom: 16px;">
+                    <h4>長期持有：與時間做朋友</h4>
+                    <p>巴菲特的名言：「如果你不願意持有一支股票十年，那就不要持有它十秒鐘。」 他專注於企業的長期增長潛力，忽略市場的短期波動，讓複利發揮最大效果。</p>
+                </div>
+                <div class="concept-card">
+                    <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWE5ZDU5Y2U5YTQyNWE2OTU4NTdmYmMzNDFlY2M4NWE1NjM2ZDYwMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7abqxgdSA62m3fAA/giphy.gif" alt="Business Moat GIF" style="max-width: 100px; margin-bottom: 16px;">
+                    <h4>護城河：尋找持久競爭優勢</h4>
+                    <p>「護城河」是指企業能夠抵禦競爭對手的獨特優勢，例如強大的品牌、專利技術或規模經濟。巴菲特專注於投資那些擁有寬闊且持久護城河的公司。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="taiwan-stocks" class="section">
+        <div class="container">
+            <h2 class="section-title">台股歷史發展</h2>
+            <div class="chart-container" style="position: relative; height: 400px;">
+                <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzRjMDIxOTM2OTMyZGMyNmM3ZGM5MmFjYjMzNjQ4NmU1OTc1OWFlZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7bue6Kjr2I9T6oG4/giphy.gif" alt="Stock Market Analysis GIF" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); opacity: 0.1; pointer-events: none; max-width: 80%; max-height: 80%;">
+                <canvas id="taiwanStockChart"></canvas>
+            </div>
+            <div class="stock-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1988</div>
+                    <div class="timeline-content">開放證券公司設立</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1990</div>
+                    <div class="timeline-content">創下12682點史高後暴跌</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">疫情與科技股大漲</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">AI熱潮推動</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="section">
+        <div class="container">
+            <h2 class="section-title">投資工具學習</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <h3>股票</h3>
+                    <p>代表公司所有權的證券</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">資本利得</span>
+                        <span class="feature-tag">股息收入</span>
+                        <span class="feature-tag">投票權</span>
+                    </div>
+                    <div class="risk-meter">
+                        <label>風險等級：中高</label>
+                        <div class="risk-bar">
+                            <div class="risk-fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <h3>ETF</h3>
+                    <p>交易所交易基金，追蹤指數表現</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">分散風險</span>
+                        <span class="feature-tag">低費用</span>
+                        <span class="feature-tag">流動性佳</span>
+                    </div>
+                    <div class="risk-meter">
+                        <label>風險等級：中</label>
+                        <div class="risk-bar">
+                            <div class="risk-fill" style="width: 50%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <h3>債券</h3>
+                    <p>固定收益證券，定期支付利息</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">穩定收益</span>
+                        <span class="feature-tag">保本性</span>
+                        <span class="feature-tag">利率敏感</span>
+                    </div>
+                    <div class="risk-meter">
+                        <label>風險等級：低</label>
+                        <div class="risk-bar">
+                            <div class="risk-fill" style="width: 25%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title">投資組合分析器</h2>
+            <div class="portfolio-analyzer">
+                <div class="stock-input">
+                    <h3>新增至您的投資組合</h3>
+                    <div class="stock-grid">
+                        <div class="stock-card" onclick="addToPortfolio('2330', '台積電', 1260)">
+                            <h4>2330 台積電 (半導體)</h4>
+                            <p>價格: $1260 | PE: 22.38 | 殖利率: 2.31%</p>
+                        </div>
+                        <div class="stock-card" onclick="addToPortfolio('2317', '鴻海', 217.50)">
+                            <h4>2317 鴻海 (電子製造)</h4>
+                            <p>價格: $217.50 | PE: 12.3 | 殖利率: 4.2%</p>
+                        </div>
+                        <div class="stock-card" onclick="addToPortfolio('2454', '聯發科', 1485)">
+                            <h4>2454 聯發科 (IC設計)</h4>
+                            <p>價格: $1485 | PE: 22.26 | 殖利率: 3.98%</p>
+                        </div>
+                        <div class="stock-card" onclick="addToPortfolio('2881', '富邦金', 81.0)">
+                            <h4>2881 富邦金 (金融)</h4>
+                            <p>價格: $81.0 | PE: 7.01 | 殖利率: 2.87%</p>
+                        </div>
+                         <div class="stock-card" onclick="addToPortfolio('2882', '國泰金', 61.5)">
+                            <h4>2882 國泰金 (金融)</h4>
+                            <p>價格: $61.5 | PE: 8.95 | 殖利率: 5.58%</p>
+                        </div>
+                        <div class="stock-card" onclick="addToPortfolio('1216', '統一', 82.5)">
+                            <h4>1216 統一 (食品)</h4>
+                            <p>價格: $82.5 | PE: 24.5 | 殖利率: 3.5%</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-summary">
+                    <h3>我的投資組合</h3>
+                    <div id="portfolioList" class="portfolio-list">
+                        <p class="empty-portfolio">尚未新增任何股票</p>
+                    </div>
+                    <div class="portfolio-chart-container" style="position: relative; height: 300px;">
+                        <canvas id="portfolioChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="valuation" class="section">
+        <div class="container">
+            <h2 class="section-title">估價方法與工具</h2>
+            <div class="valuation-explanation">
+                <div class="concept-card">
+                    <h4>本益比 (P/E Ratio)</h4>
+                    <p>衡量公司目前股價相對於每股盈餘的倍數。是衡量股票是否被高估或低估的常用指標。</p>
+                </div>
+                <div class="concept-card">
+                    <h4>股價淨值比 (P/B Ratio)</h4>
+                    <p>將股價與每股淨值進行比較。低於1可能意味著股價被低估，特別適用於評估資產密集型公司。</p>
+                </div>
+                <div class="concept-card">
+                    <h4>現金流量折現法 (DCF)</h4>
+                    <p>一種更複雜的絕對估值模型，透過預測公司未來的自由現金流並將其折現回現值，來評估企業價值。</p>
+                </div>
+            </div>
+            <div class="valuation-tools">
+                <div class="calculator-card">
+                    <h3>複利計算器</h3>
+                    <div class="form-group">
+                        <label for="principal">初始投資金額</label>
+                        <input type="number" id="principal" class="form-control" placeholder="100000">
+                    </div>
+                    <div class="form-group">
+                        <label for="rate">年報酬率 (%)</label>
+                        <input type="number" id="rate" class="form-control" placeholder="8">
+                    </div>
+                    <div class="form-group">
+                        <label for="years">投資年數</label>
+                        <input type="number" id="years" class="form-control" placeholder="10">
+                    </div>
+                    <button class="btn btn--primary" onclick="calculateCompound()">計算複利</button>
+                    <div id="compoundResult" class="calculation-result"></div>
+                </div>
+                
+                <div class="calculator-card">
+                    <h3>股息殖利率計算</h3>
+                    <div class="form-group">
+                        <label for="stockPrice">股票價格</label>
+                        <input type="number" id="stockPrice" class="form-control" placeholder="100">
+                    </div>
+                    <div class="form-group">
+                        <label for="dividend">年股息</label>
+                        <input type="number" id="dividend" class="form-control" placeholder="5">
+                    </div>
+                    <button class="btn btn--primary" onclick="calculateYield()">計算殖利率</button>
+                    <div id="yieldResult" class="calculation-result"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="section">
+        <div class="container">
+            <h2 class="section-title">學習測驗</h2>
+            <div class="quiz-container">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span id="questionCounter">題目 1 / 3</span>
+                </div>
+                <div class="quiz-question">
+                    <h3 id="questionText">巴菲特投資哲學中最重要的原則是什麼？</h3>
+                    <div class="quiz-options" id="quizOptions">
+                        <button class="quiz-option" onclick="selectAnswer(0)">短期獲利</button>
+                        <button class="quiz-option" onclick="selectAnswer(1)">價值投資</button>
+                        <button class="quiz-option" onclick="selectAnswer(2)">技術分析</button>
+                        <button class="quiz-option" onclick="selectAnswer(3)">消息面交易</button>
+                    </div>
+                    <div class="quiz-explanation" id="quizExplanation"></div>
+                    <div class="quiz-controls">
+                        <button class="btn btn--secondary" id="prevBtn" onclick="prevQuestion()" disabled>上一題</button>
+                        <button class="btn btn--primary" id="nextBtn" onclick="nextQuestion()" disabled>下一題</button>
+                    </div>
+                </div>
+                <div class="quiz-results hidden" id="quizResults">
+                    <h3>測驗結果</h3>
+                    <div class="score-display">
+                        <span id="finalScore">0</span> / 3
+                    </div>
+                    <button class="btn btn--primary" onclick="restartQuiz()">重新測驗</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sharing" class="section">
+        <div class="container">
+            <h2 class="section-title">投資心得分享</h2>
+            <div class="sharing-container">
+                <div class="share-form">
+                    <h3>分享您的投資心得</h3>
+                    <div class="form-group">
+                        <label for="authorName">姓名</label>
+                        <input type="text" id="authorName" class="form-control" placeholder="請輸入您的姓名">
+                    </div>
+                    <div class="form-group">
+                        <label for="shareContent">心得內容</label>
+                        <textarea id="shareContent" class="form-control" rows="4" placeholder="分享您的投資心得..."></textarea>
+                    </div>
+                    <button class="btn btn--primary" onclick="submitShare()">發佈心得</button>
+                </div>
+                <div class="shares-list">
+                    <h3>學員心得</h3>
+                    <div id="sharesList" class="shares-container">
+                        <div class="share-item">
+                            <div class="share-header">
+                                <strong>投資新手小明</strong>
+                                <span class="share-date">2024-01-15</span>
+                            </div>
+                            <p>跟著巴菲特的理念學習價值投資，讓我對投資有了全新的認識。不再追高殺低，而是專注於企業的內在價值。</p>
+                        </div>
+                        <div class="share-item">
+                            <div class="share-header">
+                                <strong>資深投資人小華</strong>
+                                <span class="share-date">2024-01-10</span>
+                            </div>
+                            <p>複利的威力真的很驚人！透過長期投資優質企業，我的投資組合穩定成長。時間真的是投資者最好的朋友。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">投資新聞彙總</h2>
+            <div class="news-grid">
+                <article class="news-item">
+                    <h4>巴菲特2024年股東信重點：現金儲備創新高</h4>
+                    <p>波克夏現金達3342億美元，巴菲特強調長期投資價值</p>
+                    <span class="news-date">2024-02-22</span>
+                </article>
+                <article class="news-item">
+                    <h4>台股2024年表現亮眼：年漲幅達28.47%</h4>
+                    <p>AI產業帶動下，台股創下多項歷史新高</p>
+                    <span class="news-date">2024-12-31</span>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <section id="disclaimer" class="section">
+        <div class="container">
+            <h2 class="section-title">您應該知道的事</h2>
+            <div class="card">
+                <div class="card__body">
+                    <h4>本課程您不會學到：</h4>
+                    <ul>
+                        <li>買低賣高</li>
+                        <li>如何快速致富</li>
+                        <li>內線消息</li>
+                        <li>教你如何當沖</li>
+                        <li>嚴選個股及推薦</li>
+                    </ul>
+                    <p>我們的重點是建立穩健、可持續的長期投資策略。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>耐力財富學院</h4>
+                    <p>專業的投資教育平台</p>
+                </div>
+                <div class="footer-section">
+                    <h4>聯絡資訊</h4>
+                    <p>講師：Iverson 耐力財富教練</p>
+                </div>
+                <div class="footer-section">
+                    <h4>免責聲明</h4>
+                    <p>本網站內容僅供教育用途，不構成投資建議</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
