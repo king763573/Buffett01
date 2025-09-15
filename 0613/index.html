@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資理財學習系統</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 首頁 - 模式選擇 -->
+    <div id="home-screen" class="screen active">
+        <div class="container">
+            <div class="hero-section">
+                <h1>💰 投資理財學習系統</h1>
+                <p class="hero-description">
+                    透過雙難度互動式學習掌握投資理財知識<br>
+                    每次測驗5題，檢視您的學習成果
+                </p>
+                
+                <div class="mode-selection">
+                    <div class="mode-card easy-mode" id="easy-mode-btn">
+                        <div class="mode-icon">🎯</div>
+                        <h3>簡單模式</h3>
+                        <p>選擇題格式<br>立即顯示正確答案</p>
+                        <div class="mode-features">
+                            <span class="feature-tag">選擇題</span>
+                            <span class="feature-tag">即時反饋</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mode-card hard-mode" id="hard-mode-btn">
+                        <div class="mode-icon">🧠</div>
+                        <h3>困難模式</h3>
+                        <p>翻牌式學習卡<br>自主評分系統</p>
+                        <div class="mode-features">
+                            <span class="feature-tag">翻牌卡</span>
+                            <span class="feature-tag">自我評估</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats-section">
+                    <div class="stat-item">
+                        <span class="stat-number">40</span>
+                        <span class="stat-label">題目總數</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">每次測驗</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">8</span>
+                        <span class="stat-label">知識領域</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 簡單模式測驗畫面 -->
+    <div id="quiz-easy-screen" class="screen hidden">
+        <div class="container">
+            <div class="quiz-header">
+                <button class="back-btn" id="back-to-home-easy">← 返回首頁</button>
+                <div class="progress-indicator">
+                    <span id="current-question-easy">1</span> / <span id="total-questions-easy">5</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill-easy"></div>
+                </div>
+            </div>
+            
+            <div class="question-container easy-question">
+                <div class="question-card">
+                    <div class="question-category" id="question-category-easy"></div>
+                    <h2 class="question-text" id="question-text-easy"></h2>
+                    
+                    <div class="options-container" id="options-container">
+                        <!-- 選項將由 JavaScript 動態生成 -->
+                    </div>
+                    
+                    <div class="answer-feedback hidden" id="answer-feedback">
+                        <div class="feedback-result" id="feedback-result"></div>
+                        <div class="correct-answer" id="correct-answer-display"></div>
+                        <button class="btn btn--outline explanation-btn" id="explanation-btn-easy">
+                            📚 詳細說明
+                        </button>
+                        <button class="btn btn--primary next-btn" id="next-btn-easy">
+                            下一題 →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 困難模式測驗畫面 -->
+    <div id="quiz-hard-screen" class="screen hidden">
+        <div class="container">
+            <div class="quiz-header">
+                <button class="back-btn" id="back-to-home-hard">← 返回首頁</button>
+                <div class="progress-indicator">
+                    <span id="current-question-hard">1</span> / <span id="total-questions-hard">5</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill-hard"></div>
+                </div>
+            </div>
+            
+            <div class="flashcard-container">
+                <div class="flashcard" id="flashcard">
+                    <div class="flashcard-inner">
+                        <!-- 問題面 -->
+                        <div class="flashcard-front">
+                            <div class="card-content">
+                                <div class="question-category" id="question-category-hard"></div>
+                                <div class="question-icon">❓</div>
+                                <h2 class="question-text" id="question-text-hard"></h2>
+                                <button class="btn btn--secondary flip-btn" id="flip-btn">
+                                    翻面查看答案
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- 答案面 -->
+                        <div class="flashcard-back">
+                            <div class="card-content">
+                                <div class="answer-icon">💡</div>
+                                <h2 class="answer-text" id="answer-text-hard"></h2>
+                                <div class="action-buttons">
+                                    <button class="btn btn--outline explanation-btn" id="explanation-btn-hard">
+                                        📚 詳細說明
+                                    </button>
+                                    <div class="answer-buttons">
+                                        <button class="btn btn--success" id="correct-btn">
+                                            ✅ 答對了
+                                        </button>
+                                        <button class="btn btn--error" id="wrong-btn">
+                                            ❌ 答錯了
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 結果畫面 -->
+    <div id="result-screen" class="screen hidden">
+        <div class="container">
+            <div class="result-container">
+                <div class="result-icon" id="result-icon">🎉</div>
+                <h1 class="result-title">測驗完成！</h1>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span class="score-text" id="score-text">0/5</span>
+                        <span class="score-label">答對題數</span>
+                    </div>
+                    <div class="percentage-text" id="percentage-text">0%</div>
+                </div>
+                <p class="result-message" id="result-message"></p>
+                <div class="result-actions">
+                    <button class="btn btn--primary btn--lg" id="restart-btn">
+                        重新測驗
+                    </button>
+                    <button class="btn btn--outline" id="home-btn">
+                        返回首頁
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 說明彈出視窗 -->
+    <div id="explanation-modal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>📚 詳細說明</h3>
+                <button class="modal-close" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="explanation-category" id="explanation-category"></div>
+                <h4 class="explanation-question" id="explanation-question"></h4>
+                <p class="explanation-answer" id="explanation-answer"></p>
+                <p class="explanation-text" id="explanation-text"></p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--secondary" id="close-explanation">
+                    關閉
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
